@@ -94,8 +94,8 @@ logo_design/
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/ai-logo-design-agent.git
-cd ai-logo-design-agent
+git clone https://github.com/Mr-Macharia/AI-Logo-Design-Agent.git
+cd AI-Logo-Design-Agent
 ```
 
 2. **Install UV package manager**
@@ -230,9 +230,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-Your Name - [@yourtwitter](https://twitter.com/yourtwitter) - your.email@example.com
+Gichogu Macharia - [LinkedIn](https://www.linkedin.com/in/gichogu-macharia)
 
-Project Link: [https://github.com/yourusername/ai-logo-design-agent](https://github.com/yourusername/ai-logo-design-agent)
+Project Link: [https://github.com/Mr-Macharia/AI-Logo-Design-Agent](https://github.com/Mr-Macharia/AI-Logo-Design-Agent)
 
 ---
 
