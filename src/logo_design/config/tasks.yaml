@@ -1,0 +1,56 @@
+brand_research_task:
+  description: >
+    Conduct thorough brand research on companies that are similar to the brand given the information in "knowledge/brand_information.txt".
+    Create a comprehensive report that can be used to design a unique and effective brand identity based on this research.
+  expected_output: >
+    A structured and comprehensive report detailing key branding insights, trends, and strategies of similar brands.
+  agent: brand_researcher
+  output_file: "results/brand_research_report.txt"
+
+concept_design_task:
+  description: >
+    Create innovative and visually appealing branding concepts for a logo based on the brand research report provided by the Brand Research Specialist.
+  expected_output: >
+    A comprehensive recommendation for a set of creative branding concepts that effectively translate the brand research insights into compelling visual ideas for a logo.
+  agent: concept_designer
+  context: ["brand_research_task"]
+  output_file: "results/concept_design_recommendation.txt"
+
+visual_identity_task:
+  description: >
+    Develop a cohesive visual identity for the brand based on the concepts created by the Concept Designer. 
+    This includes selecting color schemes, typography, and imagery that align with the brand's values and appeal to its target audience.
+  expected_output: >
+    A detailed visual identity guideline that outlines the selected color schemes, typography, and imagery for the brand to be used in various branding materials.
+  agent: visual_identity_specialist
+  context: ["concept_design_task"]
+  output_file: "results/visual_identity_guidelines.txt"
+
+brand_logo_design_task:
+  description: >
+    Describe a unique and memorable logo design for the brand based on the visual identity developed by the Visual Identity Specialist. 
+    The logo should effectively represent the brand's values and appeal to its target audience.
+  expected_output: >
+    A comprehensive logo design description that includes visual elements, symbolism, and rationale behind the design choices.
+  agent: brand_logo_designer
+  context: ["visual_identity_task"]
+  output_file: "results/brand_logo_design_description.txt"
+
+logo_quality_review_task:
+  description: >
+    Evaluate the proposed logo design for the brand, ensuring it meets high standards of quality, effectiveness, and alignment with the brand's values and target audience.
+    Include constructive feedback and suggestions for improvement to enhance the logo's overall impact.
+  expected_output: >
+    A detailed review report that assesses the logo design's strengths and areas for improvement, along with actionable recommendations.
+  agent: logo_quality_reviewer
+  context: ["brand_logo_design_task", "visual_identity_task", "concept_design_task", "brand_research_task"]
+  output_file: "results/logo_quality_review_report.txt"
+
+revise_branding_task:
+  description: >
+    Based on the quality review feedback, create a final, polished version of the brand logo design that addresses all recommendations and improvements.
+  expected_output: >
+    A refined and final logo design description that incorporates all feedback and represents the best possible version of the brand identity.
+  agent: brand_logo_designer
+  context: ["concept_design_task", "brand_logo_design_task", "logo_quality_review_task", "visual_identity_task"]
+  output_file: "results/final_brand_logo_design.txt"

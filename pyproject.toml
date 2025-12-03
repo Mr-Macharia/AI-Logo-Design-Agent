@@ -1,0 +1,27 @@
+[project]
+name = "logo_design"
+version = "0.1.0"
+description = "logo_design using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[azure-ai-inference,tools]==1.6.0",
+    "litellm>=1.80.7",
+    "pypdf2>=3.0.1",
+    "tavily-python>=0.7.13",
+]
+
+[project.scripts]
+logo_design = "logo_design.main:run"
+run_crew = "logo_design.main:run"
+train = "logo_design.main:train"
+replay = "logo_design.main:replay"
+test = "logo_design.main:test"
+run_with_trigger = "logo_design.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"
